@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  background-image: linear-gradient(
+    to bottom,
+    oklch(82.8% 0.111 230.318),
+    oklch(83.3% 0.145 321.434)
+  );
+}
