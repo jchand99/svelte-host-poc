@@ -28,5 +28,5 @@
 </script>
 
 {#if RemoteComponent}
-    <RemoteComponent {basePath}/>
+    <RemoteComponent {basePath} />
 {/if}

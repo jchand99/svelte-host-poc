@@ -13,9 +13,14 @@ export default defineConfig({
       },
       shared: {
         svelte: {
+          eager: true,
           singleton: true,
         },
         "svelte/internal/client": {
+          singleton: true,
+        },
+        "@svelte-router/core": {
+          eager: true,
           singleton: true,
         },
       },
